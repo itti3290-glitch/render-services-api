@@ -1,0 +1,16 @@
+{
+  "name": "render-services-api",
+  "version": "1.0.0",
+  "description": "Express app that returns the list of services in my Render account",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
